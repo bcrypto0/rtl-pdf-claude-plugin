@@ -1,5 +1,6 @@
 {
   "name": "rtl-pdf",
+  "displayName": "RTL PDF",
   "version": "1.0.0",
   "description": "Make correctly shaped, right to left PDFs from Persian (Farsi), Arabic and Urdu text, and check or repair broken Arabic script text. Five skills plus the RTL PDF connector.",
   "author": {
@@ -8,6 +9,11 @@
   },
   "homepage": "https://rtlpdf.com",
   "license": "MIT",
+  "repository": "https://github.com/bcrypto0/rtl-pdf-claude-plugin",
+  "privacyPolicyUrl": "https://rtlpdf.com/privacy",
+  "termsOfServiceUrl": "https://rtlpdf.com/terms",
+  "supportUrl": "https://rtlpdf.com/support",
+  "documentationUrl": "https://rtlpdf.com/connect",
   "keywords": [
     "pdf",
     "arabic",
