@@ -8,6 +8,7 @@
   },
   "homepage": "https://rtlpdf.com",
   "license": "MIT",
+  "privacyPolicyUrl": "https://rtlpdf.com/privacy",
   "keywords": [
     "pdf",
     "arabic",
