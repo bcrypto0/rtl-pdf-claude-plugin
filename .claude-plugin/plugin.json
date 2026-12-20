@@ -1,0 +1,21 @@
+{
+  "name": "rtl-pdf",
+  "version": "1.0.0",
+  "description": "Make correctly shaped, right to left PDFs from Persian (Farsi), Arabic and Urdu text, and check or repair broken Arabic script text. Five skills plus the RTL PDF connector.",
+  "author": {
+    "name": "Bilal El Homsi",
+    "url": "https://rtlpdf.com"
+  },
+  "homepage": "https://rtlpdf.com",
+  "license": "MIT",
+  "keywords": [
+    "pdf",
+    "arabic",
+    "persian",
+    "farsi",
+    "urdu",
+    "rtl",
+    "nastaliq",
+    "right-to-left"
+  ]
+}
