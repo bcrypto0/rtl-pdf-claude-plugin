@@ -33,13 +33,31 @@ The tools lay out and check text. They do not write, translate or change your wo
 
 ## Install
 
-To add the RTL PDF connector to Claude, follow https://rtlpdf.com/connect
+Find RTL PDF in the Claude directory and add it. To add the connector by hand, follow https://rtlpdf.com/connect
 
 ## بالعربية
 
 إضافة RTL PDF تساعد Claude على إنشاء ملفات PDF صحيحة بالعربية والفارسية والأردية: حروف متصلة، واتجاه من اليمين إلى اليسار، وأرقام وتواريخ وكلمات إنجليزية في مكانها الصحيح.
 
 تضم خمس مهارات: PDF فارسي، PDF عربي، PDF أردو بخط نستعليق، إصلاح النص العربي المعطوب، والمستندات التي تجمع لغتين. الأدوات تنسّق النص وتفحصه فقط، ولا تكتب ولا تترجم ولا تغيّر كلماتك. رابط التنزيل يبقى صالحًا 24 ساعة.
+
+## فارسی
+
+افزونه‌ی RTL PDF به Claude کمک می‌کند PDFهای فارسی، عربی و اردو را درست بسازد: حروف به هم متصل، متن راست به چپ، و اعداد، تاریخ‌ها و واژه‌های انگلیسی در جای درست خود.
+
+پنج مهارت دارد: PDF فارسی، PDF عربی، PDF اردو با خط نستعلیق، اصلاح متن عربی به‌هم‌ریخته، و سندهای دوزبانه. ابزارها فقط متن را صفحه‌آرایی و بررسی می‌کنند؛ چیزی نمی‌نویسند، ترجمه نمی‌کنند و واژه‌های شما را تغییر نمی‌دهند. لینک دانلود ۲۴ ساعت اعتبار دارد.
+
+## اردو
+
+RTL PDF پلگ ان Claude کو اردو، فارسی اور عربی کی درست PDF بنانے میں مدد دیتا ہے: حروف جڑے ہوئے، سطریں دائیں سے بائیں، اور اعداد، تاریخیں اور انگریزی الفاظ اپنی صحیح جگہ پر۔
+
+اس میں پانچ مہارتیں ہیں: فارسی PDF، عربی PDF، نستعلیق خط میں اردو PDF، ٹوٹے ہوئے عربی متن کی درستی، اور دو زبانوں والی دستاویزات۔ ٹولز صرف متن کو ترتیب دیتے اور جانچتے ہیں۔ وہ نہ لکھتے ہیں، نہ ترجمہ کرتے ہیں اور نہ آپ کے الفاظ بدلتے ہیں۔ ڈاؤن لوڈ لنک 24 گھنٹے تک کارآمد رہتا ہے۔
+
+## En français
+
+Le plugin RTL PDF aide Claude à créer des PDF corrects en arabe, en persan et en ourdou : lettres liées, lignes de droite à gauche, chiffres, dates et mots anglais à leur place.
+
+Il comprend cinq compétences : PDF persan, PDF arabe, PDF ourdou en nastaliq, réparation de texte arabe cassé et documents bilingues. Les outils mettent le texte en page et le vérifient. Ils n'écrivent pas, ne traduisent pas et ne modifient pas vos mots. Le lien de téléchargement reste valable 24 heures.
 
 ## Links
 
